@@ -5,6 +5,7 @@ When multiple applications run on a computer, they compete for the system's avai
 One memory-management technique used to handle memory pressure is swapping. It allows the operating system to temporarily move data or, in traditional swapping models, an entire process from main memory to secondary storage, freeing RAM for other work.
 
 **What Is Swapping?**
+
 [Swapping](https://www.tpointtech.com/swapping-in-operating-system) is a memory management technique in which a process or memory contents are temporarily transferred from RAM to secondary storage and later brought back into memory when needed.
 
 The area of secondary storage used for this purpose is known as swap space.
